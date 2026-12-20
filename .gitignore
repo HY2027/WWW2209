@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local GIDD inputs and outputs (checkpoints include profile embeddings)
+/datasets/
+/runs/
+**/checkpoint.pt
+**/probabilities.npz
+**/flipped_indices.npy
